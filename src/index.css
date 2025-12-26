@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+:root{
+  --color-primary: #FFFFFF;
+  --color-secondary: #F5F5F5;
+  --color-accent: #FFD700;
+  --color-text: #0A0A0A;
+  --color-surface: #FFFFFF;
+  --color-blanco: #000000;
+}
+body{
+  font-family: "Urbanist", sans-serif;
+  background-color: var(--color-primary);
+  color: var(--color-text);
+}
+h1{
+  font-size: 64px;
+  font-weight: 600;
+  color: #000000;
+}
+h2{
+  font-size: 36px;
+  font-weight: 600;
+  color: #000000;
+}
+h3{
+  font-size: 20px;
+  font-weight: 700;
+  color: #000000;
+}
+#nosotros{
+  background-color: var(--color-primary);
+  color: var(--color-text);
+}
+#historia{
+  background-color: var(--color-secondary);
+}
+.main-header{
+  background-color: var(--color-primary);
+  padding: 45px 0;
+}
+#main-footer{
+  background-color: #000000;
+  padding: 45px 0;
+}
